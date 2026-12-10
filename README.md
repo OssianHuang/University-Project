@@ -5,3 +5,4 @@
 | 作品 | 內容 |
 | --- | --- |
 | [國道一號交通壅塞預測](traffic-prediction/README.md) | 以交通資料預測國道一號圓山至三重路段何時壅塞、何時恢復通暢。主要包含程式碼以及最終專題書。 |
+| [Excel VBA 進銷存管理系統](inventory-management/README.md) | 將商品管理、進貨檢驗、銷售出貨、退換貨與庫存更新整合成 Excel VBA 表單，並自動產生出貨單與銷售報表。 |
