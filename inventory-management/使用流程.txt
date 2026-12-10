@@ -1,0 +1,14 @@
+賬號：W001 黃宇炫
+密碼：yuxuan1228
+
+註冊流程：先用以上賬號密碼到access management界面新增員工資料，再回到登入註冊界面，使用新增后的員工資料進行註冊。
+
+備註：部分系統可能會報錯，因此要在使用前，需要到開發人員界面中，再按照執行以下流程（工具->設定引用項目->點選Microsoft Scripting Runtime），以避免報錯
+
+環境前置：
+需要「啟用 .NET Framework 3.5」
+開始功能表 → 搜尋「啟用或關閉 Windows 功能」
+勾選以下兩項
+→.NET Framework 3.5（含 .NET 2.0 和 3.0）
+→.NET Framework 4.8 Advanced Services
+點擊確定、等待安裝完成並重啟電腦
