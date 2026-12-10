@@ -5,7 +5,7 @@
 
 高速公路即時路況能顯示目前車速，但用路人也需要知道還要等多久才會恢復通暢。我們使用高速公路局的交通資料，將車速、車流量、占有率等資訊整理成時間序列，比較不同模型預測壅塞開始與解除的表現。
 
-[完整專題報告（PDF）](report/traffic-prediction-report.pdf) · [LSTM 程式](models/) · [資料前處理](data_code/)
+[專題海報（PDF）](report/project-poster.pdf) · [完整專題報告（PDF）](report/traffic-prediction-report.pdf) · [LSTM 程式](models/) · [資料前處理](data_code/)
 
 ## 我的貢獻
 
