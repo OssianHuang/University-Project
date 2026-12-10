@@ -20,5 +20,6 @@
 
 ## 最終結果
 
+- **競賽入圍**｜本專題入圍交通部高速公路局「114 年國道智慧交通管理創意競賽－國道車流行為 AI 分析與應用」學生組。[查看入圍作品獎狀（PDF）](report/competition-finalist-certificate.pdf)
 - 報告為團隊成果，完整組員及指導教授名單見[報告封面](report/traffic-prediction-report.pdf)。
 - `models/` 保留三份原始 PyTorch 腳本，`data_code/` 保留全部 11 個來源檔案。訓練輸入資料與權重需另外取得，且腳本中的資料路徑可能需要配合環境調整。
