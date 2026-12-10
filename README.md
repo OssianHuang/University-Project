@@ -1,2 +1,7 @@
-# University-Project
-This repository mainly include completed project during university
+# University Project｜大學專案作品集
+
+國立成功大學工業與資訊管理學系｜黃宏森
+
+| 作品 | 內容 |
+| --- | --- |
+| [國道一號交通壅塞預測](traffic-prediction/README.md) | 以交通資料預測國道一號圓山至三重路段何時壅塞、何時恢復通暢。收錄我主要負責的三個 LSTM 版本、資料前處理程式與團隊專題報告。 |
